@@ -14,10 +14,14 @@ Clique com o botão direito no botão Iniciar, abra o **Terminal** ou **Windows 
 irm https://raw.githubusercontent.com/atendimentoejcinformatica-max/EJC-Optimizer/main/run.ps1 | iex
 ```
 
-### Opção 2: baixar o programa
+### Opção 2: baixar o programa (.exe)
 
-1. Baixe o **EJC-Optimizer.zip** na página de [Releases](https://github.com/atendimentoejcinformatica-max/EJC-Optimizer/releases/latest) e extraia.
-2. Clique duas vezes em **`Abrir EJC Optimizer.bat`**.
+1. Baixe o **EJC-Optimizer.exe** na página de [Releases](https://github.com/atendimentoejcinformatica-max/EJC-Optimizer/releases/latest).
+2. Clique duas vezes nele.
+
+> Se aparecer a tela azul **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**. Isso acontece com programas novos que ainda não têm assinatura digital paga.
+
+Prefere sem .exe? Baixe o **EJC-Optimizer.zip**, extraia e clique duas vezes em **`Abrir EJC Optimizer.bat`**.
 
 Nas duas opções, o Windows pergunta se o programa pode fazer alterações: clique em **Sim**. Depois marque o que quiser (ou clique em **Recomendados**) e em **Aplicar**.
 
