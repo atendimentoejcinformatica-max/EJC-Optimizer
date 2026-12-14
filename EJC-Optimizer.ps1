@@ -38,8 +38,8 @@ if (-not $ehAdmin -and -not $Teste) {
     # Rodando pelo comando de uma linha (irm): baixa o script e abre como administrador
     try {
         $temp = Join-Path $env:TEMP 'EJC-Optimizer.ps1'
-        $codigo = Invoke-RestMethod -Uri $UrlScript -UseBasicParsing
-        [IO.File]::WriteAllText($temp, $codigo, (New-Object Text.UTF8Encoding $true))
+        $codigo = [string](Invoke-RestMethod -Uri $UrlScript -UseBasicParsing)
+        [IO.File]::WriteAllText($temp, $codigo.TrimStart([char]0xFEFF),(New-Object Text.UTF8Encoding $true))
         Start-Process powershell.exe -Verb RunAs -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$temp`""
     } catch {
         Write-Host 'O EJC Optimizer precisa ser aberto como Administrador.' -ForegroundColor Yellow

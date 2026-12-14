@@ -11,7 +11,7 @@ Remove apps que vêm de fábrica, desliga a telemetria e os anúncios, ajusta a 
 Clique com o botão direito no botão Iniciar, abra o **Terminal** ou **Windows PowerShell**, cole o comando abaixo e aperte Enter:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/atendimentoejcinformatica-max/EJC-Optimizer/main/EJC-Optimizer.ps1)))
+irm https://raw.githubusercontent.com/atendimentoejcinformatica-max/EJC-Optimizer/main/run.ps1 | iex
 ```
 
 ### Opção 2: baixar o programa
