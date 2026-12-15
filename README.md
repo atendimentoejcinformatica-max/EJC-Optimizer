@@ -38,14 +38,6 @@ Antes de mudar qualquer coisa, o app cria um **ponto de restauração** do Windo
 
 Os itens marcados como **Recomendado** são seguros para a maioria das pessoas.
 
-## Modo teste
-
-Para abrir a tela **sem mudar nada no PC** (bom para gravar vídeo ou conhecer o app):
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\EJC-Optimizer.ps1 -Teste
-```
-
 ## Aviso
 
 Use por sua conta e risco. O app só mexe em configurações do Windows, mas é sempre bom ter backup dos seus arquivos.
